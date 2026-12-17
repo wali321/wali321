@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 276" width="900" height="276" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">wali321 — Systems &amp; AI Engineering Profile</title>
-  <desc id="hero-desc">Engineering profile banner for wali321 (@wali321) detailing core stack and ACP JSON-RPC 2.0 multi-agent runtime topology.</desc>
+  <desc id="hero-desc">Engineering profile banner for S. Wali Haider Rizvi (@wali321) detailing core stack and ACP JSON-RPC 2.0 multi-agent runtime topology.</desc>
   <style>
     :root {
       --canvas: #FAFAFA;
@@ -168,7 +168,7 @@
   <text x="876" y="23" text-anchor="end" font-size="10" font-weight="600" letter-spacing="0.05em" fill="#3F3F46" class="mono secondary-fill">ACP // JSON-RPC 2.0</text>
 
   <!-- Left Identity Bay -->
-  <text x="32" y="96" font-size="32" font-weight="700" letter-spacing="-0.03em" fill="#09090B" class="sans fg-fill">wali321<tspan class="cursor-bar accent-fill" fill="#EA580C" dx="5">|</tspan></text>
+  <text x="32" y="96" font-size="32" font-weight="700" letter-spacing="-0.03em" fill="#09090B" class="sans fg-fill">S. Wali Haider Rizvi<tspan class="cursor-bar accent-fill" fill="#EA580C" dx="5">|</tspan></text>
   <text x="32" y="128" font-size="14" font-weight="400" fill="#3F3F46" class="sans secondary-fill">Systems &amp; AI engineer building deterministic developer tools,</text>
   <text x="32" y="150" font-size="14" font-weight="400" fill="#3F3F46" class="sans secondary-fill">multi-agent desktop runtimes, and empirical evaluation suites.</text>
 
