@@ -2,7 +2,7 @@
 
 Fetches live GitHub user telemetry via GraphQL (when GITHUB_TOKEN is available)
 or public REST APIs, falls back cleanly when offline or rate-limited, and writes
-three connected manga-editorial SVG panels into ``assets/``.
+two connected manga-editorial SVG panels into ``assets/``.
 """
 
 from __future__ import annotations
@@ -775,239 +775,6 @@ def render_stats_panel(stats: ProfileStats) -> str:
 """
 
 
-def render_interests_grid(stats: ProfileStats) -> str:
-    """Render Panel 3: 4-column animated manga strip for Code, One Piece, Bleach, Football."""
-    username_esc = escape(stats.username)
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245" role="img" aria-label="Core Interests Grid for {username_esc}: Code, One Piece, Bleach, Football">
-  <style>{COMMON_THEME_CSS}
-    .mono {{
-      font-family: var(--mono);
-    }}
-    .panel-enter {{
-      opacity: 0;
-      transform: translateY(8px);
-      animation: panelReveal 0.48s var(--ease-out) both;
-    }}
-    .delay-0 {{ animation-delay: 0ms; }}
-    .delay-1 {{ animation-delay: 80ms; }}
-    .delay-2 {{ animation-delay: 160ms; }}
-    .delay-3 {{ animation-delay: 240ms; }}
-    .code-slash {{
-      stroke-dasharray: 100;
-      stroke-dashoffset: 100;
-      animation: drawStroke 0.7s var(--ease-out) 0.25s forwards;
-    }}
-    .code-cursor {{
-      animation: blink 1.1s steps(2, start) infinite;
-    }}
-    .compass-needle {{
-      transform-origin: 0 0;
-      animation: needleSwing 5.5s ease-in-out infinite;
-    }}
-    .wave-flow {{
-      stroke-dasharray: 20 8;
-      animation: waveMove 2.8s linear infinite;
-    }}
-    .wave-flow-alt {{
-      stroke-dasharray: 14 10;
-      animation: waveMove 3.4s linear infinite reverse;
-    }}
-    .bankai-slash {{
-      stroke-dasharray: 100;
-      stroke-dashoffset: 100;
-      animation: slashSweep 4.2s var(--ease-out) infinite;
-    }}
-    .reiatsu-line {{
-      stroke-dasharray: 100;
-      stroke-dashoffset: 100;
-      animation: slashSweep 4.2s var(--ease-out) 0.14s infinite;
-    }}
-    @keyframes panelReveal {{
-      from {{ opacity: 0; transform: translateY(8px); }}
-      to {{ opacity: 1; transform: translateY(0); }}
-    }}
-    @keyframes drawStroke {{
-      from {{ stroke-dashoffset: 100; }}
-      to {{ stroke-dashoffset: 0; }}
-    }}
-    @keyframes blink {{
-      0%, 49% {{ opacity: 1; }}
-      50%, 100% {{ opacity: 0; }}
-    }}
-    @keyframes needleSwing {{
-      0%, 100% {{ transform: rotate(-16deg); }}
-      50% {{ transform: rotate(22deg); }}
-    }}
-    @keyframes waveMove {{
-      from {{ stroke-dashoffset: 56; }}
-      to {{ stroke-dashoffset: 0; }}
-    }}
-    @keyframes slashSweep {{
-      0% {{ stroke-dashoffset: 100; opacity: 0.2; }}
-      22%, 78% {{ stroke-dashoffset: 0; opacity: 1; }}
-      94%, 100% {{ stroke-dashoffset: -100; opacity: 0.25; }}
-    }}
-    @media (prefers-reduced-motion: reduce) {{
-      .panel-enter, .code-slash, .code-cursor, .compass-needle,
-      .wave-flow, .wave-flow-alt, .bankai-slash, .reiatsu-line {{
-        animation: none;
-        opacity: 1;
-        transform: none;
-        stroke-dashoffset: 0;
-      }}
-    }}
-  </style>
-
-  <defs>
-    <pattern id="halftone-grid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
-      <circle cx="2" cy="2" r="1" fill="#111811" class="ink-fill" />
-    </pattern>
-  </defs>
-
-  <!-- Panel 1: CODE -->
-  <g transform="translate(2, 0)">
-    <g class="panel-enter delay-0">
-      <rect x="0" y="2" width="218" height="241" fill="#FAF7F0" stroke="#111811" stroke-width="2" class="bg-fill ink-stroke" />
-      <rect x="1" y="33" width="216" height="112" fill="url(#halftone-grid)" opacity="0.09" />
-      <line x1="0" y1="32" x2="218" y2="32" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="0" y1="146" x2="218" y2="146" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-
-      <rect x="12" y="14" width="6" height="6" fill="#B91C1C" class="accent-fill" />
-      <text x="24" y="20.5" font-size="10" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">01</text>
-      <text x="206" y="20.5" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">SYS.DEV</text>
-
-      <!-- Terminal Bracket Glyph -->
-      <path d="M 78 70 L 60 86 L 78 102" fill="none" stroke="#111811" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" class="ink-stroke" />
-      <path d="M 140 70 L 158 86 L 140 102" fill="none" stroke="#111811" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" class="ink-stroke" />
-      <path d="M 118 64 L 100 108" fill="none" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="square" pathLength="100" class="accent-stroke code-slash" />
-      <line x1="94" y1="118" x2="124" y2="118" stroke="#111811" stroke-width="2" class="ink-stroke code-cursor" />
-
-      <text x="14" y="169" font-size="14" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">CODE</text>
-      <rect x="14" y="175" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
-
-      <!-- 2x2 Stack Tags -->
-      <rect x="14" y="187" width="90" height="21" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="59" y="201" text-anchor="middle" font-size="10" font-weight="700" fill="#111811" class="mono ink-fill">Rust</text>
-
-      <rect x="114" y="187" width="90" height="21" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="159" y="201" text-anchor="middle" font-size="10" font-weight="700" fill="#111811" class="mono ink-fill">Python</text>
-
-      <rect x="14" y="213" width="90" height="21" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="59" y="227" text-anchor="middle" font-size="10" font-weight="700" fill="#111811" class="mono ink-fill">Next.js</text>
-
-      <rect x="114" y="213" width="90" height="21" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="159" y="227" text-anchor="middle" font-size="10" font-weight="700" fill="#111811" class="mono ink-fill">Tauri</text>
-    </g>
-  </g>
-
-  <!-- Panel 2: ONE PIECE -->
-  <g transform="translate(228, 0)">
-    <g class="panel-enter delay-1">
-      <rect x="0" y="2" width="218" height="241" fill="#FAF7F0" stroke="#111811" stroke-width="2" class="bg-fill ink-stroke" />
-      <rect x="1" y="33" width="216" height="112" fill="url(#halftone-grid)" opacity="0.09" />
-      <line x1="0" y1="32" x2="218" y2="32" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="0" y1="146" x2="218" y2="146" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-
-      <rect x="12" y="14" width="6" height="6" fill="#111811" class="ink-fill" />
-      <text x="24" y="20.5" font-size="10" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">02</text>
-      <text x="206" y="20.5" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">LOG.POSE</text>
-
-      <!-- Log Pose Compass + Flowing Grand Line Waves -->
-      <circle cx="109" cy="79" r="24" fill="none" stroke="#111811" stroke-width="1.8" class="ink-stroke" />
-      <circle cx="109" cy="79" r="18" fill="none" stroke="#525B52" stroke-width="1" stroke-dasharray="2 3" class="muted-stroke" />
-      <line x1="109" y1="51" x2="109" y2="57" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="109" y1="101" x2="109" y2="107" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="81" y1="79" x2="87" y2="79" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="131" y1="79" x2="137" y2="79" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <g transform="translate(109, 79)">
-        <g class="compass-needle">
-          <polygon points="0,-16 4,0 -4,0" fill="#B91C1C" class="accent-fill" />
-          <polygon points="0,16 4,0 -4,0" fill="#111811" class="ink-fill" />
-          <circle cx="0" cy="0" r="2.2" fill="#FAF7F0" class="bg-fill" />
-        </g>
-      </g>
-      <path d="M 46 119 Q 68 110 89 119 T 131 119 T 172 119" fill="none" stroke="#111811" stroke-width="2" stroke-linecap="round" pathLength="100" class="ink-stroke wave-flow" />
-      <path d="M 56 129 Q 76 122 96 129 T 136 129 T 164 129" fill="none" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round" pathLength="100" class="accent-stroke wave-flow-alt" />
-
-      <text x="14" y="169" font-size="14" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">ONE PIECE</text>
-      <rect x="14" y="175" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
-
-      <rect x="14" y="191" width="190" height="24" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="109" y="206.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111811" class="mono ink-fill">Grand Line Mindset</text>
-      <text x="14" y="230" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#525B52" class="mono muted-fill">UNCHARTED ROUTES</text>
-    </g>
-  </g>
-
-  <!-- Panel 3: BLEACH -->
-  <g transform="translate(454, 0)">
-    <g class="panel-enter delay-2">
-      <rect x="0" y="2" width="218" height="241" fill="#FAF7F0" stroke="#111811" stroke-width="2" class="bg-fill ink-stroke" />
-      <rect x="1" y="33" width="216" height="112" fill="url(#halftone-grid)" opacity="0.09" />
-      <line x1="0" y1="32" x2="218" y2="32" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="0" y1="146" x2="218" y2="146" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-
-      <rect x="12" y="14" width="6" height="6" fill="#111811" class="ink-fill" />
-      <text x="24" y="20.5" font-size="10" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">03</text>
-      <text x="206" y="20.5" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">REI.ATSU</text>
-
-      <!-- Diagonal Ink-Slash Reveal & Split Crescent Arc -->
-      <path d="M 85 71 A 29 29 0 0 1 129 70" fill="none" stroke="#111811" stroke-width="1.8" class="ink-stroke" />
-      <path d="M 133 107 A 29 29 0 0 1 89 108" fill="none" stroke="#111811" stroke-width="1.8" class="ink-stroke" />
-      <circle cx="109" cy="89" r="34" fill="none" stroke="#525B52" stroke-width="1" stroke-dasharray="3 4" class="muted-stroke" />
-      <path d="M 62 126 L 156 52" fill="none" stroke="#111811" stroke-width="3" stroke-linecap="square" pathLength="100" class="ink-stroke bankai-slash" />
-      <path d="M 74 128 L 146 71" fill="none" stroke="#B91C1C" stroke-width="1.4" stroke-linecap="square" pathLength="100" class="accent-stroke reiatsu-line" />
-      <path d="M 72 107 L 144 50" fill="none" stroke="#B91C1C" stroke-width="1.4" stroke-linecap="square" pathLength="100" class="accent-stroke reiatsu-line" />
-
-      <text x="14" y="169" font-size="14" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">BLEACH</text>
-      <rect x="14" y="175" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
-
-      <rect x="14" y="191" width="190" height="24" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="109" y="206.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111811" class="mono ink-fill">Bankai Execution</text>
-      <text x="14" y="230" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#525B52" class="mono muted-fill">PRECISION FOCUS</text>
-    </g>
-  </g>
-
-  <!-- Panel 4: FOOTBALL -->
-  <g transform="translate(680, 0)">
-    <g class="panel-enter delay-3">
-      <rect x="0" y="2" width="218" height="241" fill="#FAF7F0" stroke="#111811" stroke-width="2" class="bg-fill ink-stroke" />
-      <rect x="1" y="33" width="216" height="112" fill="url(#halftone-grid)" opacity="0.09" />
-      <line x1="0" y1="32" x2="218" y2="32" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-      <line x1="0" y1="146" x2="218" y2="146" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
-
-      <rect x="12" y="14" width="6" height="6" fill="#111811" class="ink-fill" />
-      <text x="24" y="20.5" font-size="10" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">04</text>
-      <text x="206" y="20.5" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">XI.PITCH</text>
-
-      <!-- Tactical Pitch Wireframe + Rolling Ball Path -->
-      <rect x="37" y="53" width="144" height="72" fill="none" stroke="#111811" stroke-width="1.6" class="ink-stroke" />
-      <line x1="109" y1="53" x2="109" y2="125" stroke="#525B52" stroke-width="1.1" class="muted-stroke" />
-      <circle cx="109" cy="89" r="13" fill="none" stroke="#525B52" stroke-width="1.1" class="muted-stroke" />
-      <rect x="37" y="71" width="18" height="36" fill="none" stroke="#525B52" stroke-width="1.1" class="muted-stroke" />
-      <rect x="163" y="71" width="18" height="36" fill="none" stroke="#525B52" stroke-width="1.1" class="muted-stroke" />
-
-      <path d="M 54 111 Q 98 60 156 76" fill="none" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="4 3" class="accent-stroke" />
-      <circle cx="156" cy="76" r="2.2" fill="#B91C1C" class="accent-fill" />
-
-      <g>
-        <animateMotion path="M 54 111 Q 98 60 156 76" dur="3.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines="0.23 1 0.32 1" />
-        <circle cx="0" cy="0" r="5.5" fill="#FAF7F0" stroke="#111811" stroke-width="1.6" class="bg-fill ink-stroke" />
-        <circle cx="0" cy="0" r="2" fill="#B91C1C" class="accent-fill" />
-      </g>
-
-      <text x="14" y="169" font-size="14" font-weight="800" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">FOOTBALL</text>
-      <rect x="14" y="175" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
-
-      <rect x="14" y="191" width="190" height="24" fill="#F2EDE2" stroke="#111811" stroke-width="1" class="bg-alt-fill ink-stroke" />
-      <text x="109" y="206.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111811" class="mono ink-fill">Tactics &amp; Pace</text>
-      <text x="14" y="230" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#525B52" class="mono muted-fill">TEMPO · VISION · SPACE</text>
-    </g>
-  </g>
-</svg>
-"""
-
-
 def write_validated_svg(path: Path, content: str) -> None:
     """Validate XML well-formedness before writing an SVG file to disk."""
     ET.fromstring(content)
@@ -1036,7 +803,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    """Entrypoint: fetch telemetry, generate 3 validated SVGs, and report output."""
+    """Entrypoint: fetch telemetry, generate 2 validated SVGs, and report output."""
     args = parse_args(argv)
     username = resolve_username(args.username)
     stats = fetch_github_stats(username, args.name, offline=args.offline)
@@ -1045,14 +812,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     outputs = {
         args.output_dir / "hero-banner.svg": render_hero_banner(stats),
         args.output_dir / "stats-panel.svg": render_stats_panel(stats),
-        args.output_dir / "interests-grid.svg": render_interests_grid(stats),
     }
 
     for out_path, svg_content in outputs.items():
         write_validated_svg(out_path, svg_content)
 
     print(
-        f"Generated 3 SVGs for @{stats.username} ({stats.display_name}) "
+        f"Generated 2 SVGs for @{stats.username} ({stats.display_name}) "
         f"[source={stats.source}, commits={stats.commits}, "
         f"repos={stats.public_repos}, stars={stats.stars}, followers={stats.followers}]"
     )
