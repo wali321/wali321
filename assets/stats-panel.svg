@@ -91,7 +91,7 @@
   <line x1="2" y1="46" x2="898" y2="46" stroke="#111811" stroke-width="2" class="ink-stroke" />
   <rect x="16" y="13" width="98" height="22" fill="#B91C1C" class="accent-badge-fill" />
   <text x="65" y="27.5" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="0.09em" fill="#FAF7F0" class="mono on-accent-fill">BOUNTY // XI</text>
-  <text x="128" y="28.5" font-size="13.5" font-weight="800" letter-spacing="0.06em" fill="#111811" class="mono num ink-fill">ACTIVE DEVELOPER · BOUNTY: 33 COMMITS</text>
+  <text x="128" y="28.5" font-size="13.5" font-weight="800" letter-spacing="0.06em" fill="#111811" class="mono num ink-fill">ACTIVE DEVELOPER · BOUNTY: 383 COMMITS</text>
   <circle cx="766" cy="24" r="3.5" fill="#B91C1C" class="accent-fill" />
   <text x="878" y="27.5" text-anchor="end" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">DOSSIER // LIVE</text>
 
@@ -104,7 +104,7 @@
       <rect x="14" y="10" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
       <text x="14" y="25" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">COMMITS</text>
       <text x="186" y="25" text-anchor="end" font-size="8.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">BOUNTY RATING</text>
-      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">33</text>
+      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">383</text>
     </g>
   </g>
   <g transform="translate(236, 84)">
@@ -143,52 +143,52 @@
   <text x="878" y="71" text-anchor="end" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">SHARE</text>
   <g>
     <text x="478" y="102" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#B91C1C" class="mono accent-fill">01</text>
-    <text x="502" y="102" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">TypeScript</text>
-    <text x="878" y="102" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">33.5%</text>
+    <text x="502" y="102" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Python</text>
+    <text x="878" y="102" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">33.6%</text>
     <rect x="478" y="108" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
     <rect x="478" y="108" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
     <g transform="translate(478, 108)">
-      <rect x="0" y="0" width="134.0" height="8" fill="#B91C1C" class="accent-fill bar-anim delay-0" />
+      <rect x="0" y="0" width="134.4" height="8" fill="#B91C1C" class="accent-fill bar-anim delay-0" />
     </g>
   </g>
   <g>
     <text x="478" y="132" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">02</text>
-    <text x="502" y="132" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Python</text>
-    <text x="878" y="132" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">29.8%</text>
+    <text x="502" y="132" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">TypeScript</text>
+    <text x="878" y="132" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">31.6%</text>
     <rect x="478" y="138" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
     <rect x="478" y="138" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
     <g transform="translate(478, 138)">
-      <rect x="0" y="0" width="119.2" height="8" fill="#111811" class="ink-fill bar-anim delay-1" />
+      <rect x="0" y="0" width="126.4" height="8" fill="#111811" class="ink-fill bar-anim delay-1" />
     </g>
   </g>
   <g>
     <text x="478" y="162" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">03</text>
     <text x="502" y="162" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Rust</text>
-    <text x="878" y="162" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">28.4%</text>
+    <text x="878" y="162" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">26.9%</text>
     <rect x="478" y="168" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
     <rect x="478" y="168" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
     <g transform="translate(478, 168)">
-      <rect x="0" y="0" width="113.6" height="8" fill="#111811" class="ink-fill bar-anim delay-2" />
+      <rect x="0" y="0" width="107.6" height="8" fill="#111811" class="ink-fill bar-anim delay-2" />
     </g>
   </g>
   <g>
     <text x="478" y="192" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">04</text>
     <text x="502" y="192" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">CSS</text>
-    <text x="878" y="192" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">6.6%</text>
+    <text x="878" y="192" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">6.3%</text>
     <rect x="478" y="198" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
     <rect x="478" y="198" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
     <g transform="translate(478, 198)">
-      <rect x="0" y="0" width="26.4" height="8" fill="#111811" class="ink-fill bar-anim delay-3" />
+      <rect x="0" y="0" width="25.2" height="8" fill="#111811" class="ink-fill bar-anim delay-3" />
     </g>
   </g>
   <g>
     <text x="478" y="222" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">05</text>
     <text x="502" y="222" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Shell</text>
-    <text x="878" y="222" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">1.7%</text>
+    <text x="878" y="222" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">1.6%</text>
     <rect x="478" y="228" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
     <rect x="478" y="228" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
     <g transform="translate(478, 228)">
-      <rect x="0" y="0" width="6.8" height="8" fill="#111811" class="ink-fill bar-anim delay-4" />
+      <rect x="0" y="0" width="6.4" height="8" fill="#111811" class="ink-fill bar-anim delay-4" />
     </g>
   </g>
 
