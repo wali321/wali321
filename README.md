@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Hero Banner" width="100%" />
-  <br /><br />
-  <img src="./assets/stats-panel.svg" alt="Stats & Bounty Panel" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="S. Wali Haider Rizvi — Systems & Multi-Agent Engineering" width="100%" />
+  <br />
+  <img src="./assets/stats-panel.svg" alt="GitHub Telemetry, Languages & Active Repositories" width="100%" />
 </div>

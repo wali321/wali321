@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "scripts/generate_svgs.py"
+      - "scripts/**"
       - ".github/workflows/update-profile.yml"
 
 permissions:

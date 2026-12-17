@@ -1,199 +1,268 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" role="img" aria-label="GitHub Stats and Bounty Card for wali321">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">GitHub Telemetry and Languages for @wali321</title>
+  <desc id="stats-desc">GitHub telemetry for @wali321: 420 commits, 12 public repositories, 24 stars, 18 followers. Top languages: Rust 34.0%, TypeScript 31.5%, Python 26.5%, CSS 5.0%, Shell 3.0%.</desc>
   <style>
     :root {
-      --bg: #FAF7F0;
-      --bg-alt: #F2EDE2;
-      --ink: #111811;
-      --ink-muted: #525B52;
-      --ink-subtle: #C9C3B6;
-      --accent: #B91C1C;
-      --accent-badge: #B91C1C;
-      --on-accent: #FAF7F0;
-      --mono: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
-      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
-      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --canvas: #FAFAFA;
+      --surface: #F4F4F5;
+      --surface-elevated: #FFFFFF;
+      --border: #E4E4E7;
+      --border-strong: #D4D4D8;
+      --fg: #09090B;
+      --fg-secondary: #3F3F46;
+      --fg-muted: #71717A;
+      --accent: #EA580C;
+      --ok: #16A34A;
+      --lang-1: #EA580C;
+      --lang-2: #18181B;
+      --lang-3: #2563EB;
+      --lang-4: #0D9488;
+      --lang-5: #71717A;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --mono: 'Geist Mono', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #111811;
-        --bg-alt: #182118;
-        --ink: #FAF7F0;
-        --ink-muted: #A3ACA3;
-        --ink-subtle: #2A342A;
-        --accent: #CF2E2E;
-        --accent-badge: #B91C1C;
-        --on-accent: #FAF7F0;
+        --canvas: #09090B;
+        --surface: #111114;
+        --surface-elevated: #16161A;
+        --border: #232329;
+        --border-strong: #32323A;
+        --fg: #FAFAFA;
+        --fg-secondary: #D4D4D8;
+        --fg-muted: #A1A1AA;
+        --accent: #F97316;
+        --ok: #22C55E;
+        --lang-1: #F97316;
+        --lang-2: #FAFAFA;
+        --lang-3: #60A5FA;
+        --lang-4: #2DD4BF;
+        --lang-5: #71717A;
       }
     }
-    .bg-fill { fill: var(--bg); }
-    .bg-alt-fill { fill: var(--bg-alt); }
-    .ink-fill { fill: var(--ink); }
-    .muted-fill { fill: var(--ink-muted); }
+    .canvas-fill { fill: var(--canvas); }
+    .surface-fill { fill: var(--surface); }
+    .elevated-fill { fill: var(--surface-elevated); }
+    .fg-fill { fill: var(--fg); }
+    .secondary-fill { fill: var(--fg-secondary); }
+    .muted-fill { fill: var(--fg-muted); }
     .accent-fill { fill: var(--accent); }
-    .accent-badge-fill { fill: var(--accent-badge); }
-    .on-accent-fill { fill: var(--on-accent); }
-    .bg-stroke { stroke: var(--bg); }
-    .ink-stroke { stroke: var(--ink); }
-    .muted-stroke { stroke: var(--ink-muted); }
-    .subtle-stroke { stroke: var(--ink-subtle); }
+    .ok-fill { fill: var(--ok); }
+    .border-strong-fill { fill: var(--border-strong); }
+    .canvas-stroke { stroke: var(--canvas); }
+    .border-stroke { stroke: var(--border); }
+    .border-strong-stroke { stroke: var(--border-strong); }
+    .fg-stroke { stroke: var(--fg); }
+    .muted-stroke { stroke: var(--fg-muted); }
     .accent-stroke { stroke: var(--accent); }
+    .ok-stroke { stroke: var(--ok); }
+    .sans { font-family: var(--sans); }
+    .mono { font-family: var(--mono); }
+    .num { font-variant-numeric: tabular-nums; }
 
-    .mono {
-      font-family: var(--mono);
-    }
-    .num {
-      font-variant-numeric: tabular-nums;
-    }
-    .stat-enter {
-      opacity: 0;
-      transform: translateY(6px);
-      animation: fadeSlide 0.45s var(--ease-out) both;
-    }
-    .bar-anim {
+    .lang-1-fill { fill: var(--lang-1); }
+    .lang-2-fill { fill: var(--lang-2); }
+    .lang-3-fill { fill: var(--lang-3); }
+    .lang-4-fill { fill: var(--lang-4); }
+    .lang-5-fill { fill: var(--lang-5); }
+    .sync-halo {
       transform-box: fill-box;
-      transform-origin: 0 0;
-      transform: scaleX(0);
-      animation: barDraw 0.85s var(--ease-out) both;
+      transform-origin: center;
+      animation: syncPulse 2.8s ease-in-out infinite;
     }
-    .delay-0 { animation-delay: 0ms; }
-    .delay-1 { animation-delay: 75ms; }
-    .delay-2 { animation-delay: 150ms; }
-    .delay-3 { animation-delay: 225ms; }
-    .delay-4 { animation-delay: 300ms; }
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+    .cadence-peak {
+      animation: cadenceBreath 3.2s ease-in-out infinite;
     }
-    @keyframes barDraw {
-      from { transform: scaleX(0); }
-      to { transform: scaleX(1); }
+    .peak-0 { animation-delay: 0s; }
+    .peak-1 { animation-delay: 0.45s; }
+    .peak-2 { animation-delay: 0.9s; }
+    @keyframes syncPulse {
+      0%, 100% { transform: scale(1); opacity: 0.28; }
+      50% { transform: scale(1.45); opacity: 0.08; }
+    }
+    @keyframes cadenceBreath {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.68; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .stat-enter, .bar-anim {
+      .sync-halo, .cadence-peak {
         animation: none;
-        opacity: 1;
         transform: none;
+        opacity: 1;
+      }
+      .sync-halo {
+        opacity: 0.25;
       }
     }
   </style>
 
   <defs>
-    <pattern id="halftone-stats" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
-      <circle cx="2" cy="2" r="1" fill="#111811" class="ink-fill" />
-    </pattern>
+    <clipPath id="stats-clip">
+      <rect x="1" y="1" width="898" height="314" rx="11.5" />
+    </clipPath>
+    <clipPath id="spectrum-clip">
+      <rect x="0" y="0" width="394" height="8" rx="4" />
+    </clipPath>
   </defs>
 
-  <!-- Outer Frame & Corner Registration Marks -->
-  <rect x="2" y="2" width="896" height="286" fill="#FAF7F0" stroke="#111811" stroke-width="2" class="bg-fill ink-stroke" />
-  <rect x="2" y="2" width="896" height="44" fill="url(#halftone-stats)" opacity="0.06" />
+  <g clip-path="url(#stats-clip)">
+    <!-- Canvas Background & Hairline Grid -->
+    <rect x="0" y="0" width="900" height="316" fill="#FAFAFA" class="canvas-fill" />
+    <line x1="0.5" y1="38.5" x2="899.5" y2="38.5" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
+    <line x1="0.5" y1="128.5" x2="899.5" y2="128.5" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
+    <line x1="225.5" y1="38.5" x2="225.5" y2="128.5" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
+    <line x1="450.5" y1="38.5" x2="450.5" y2="128.5" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
+    <line x1="675.5" y1="38.5" x2="675.5" y2="128.5" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
+    <line x1="450.5" y1="128.5" x2="450.5" y2="315.5" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
 
-  <!-- Bounty-Style Header Bar -->
-  <line x1="2" y1="46" x2="898" y2="46" stroke="#111811" stroke-width="2" class="ink-stroke" />
-  <rect x="16" y="13" width="98" height="22" fill="#B91C1C" class="accent-badge-fill" />
-  <text x="65" y="27.5" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="0.09em" fill="#FAF7F0" class="mono on-accent-fill">BOUNTY // XI</text>
-  <text x="128" y="28.5" font-size="13.5" font-weight="800" letter-spacing="0.06em" fill="#111811" class="mono num ink-fill">ACTIVE DEVELOPER · BOUNTY: 384 COMMITS</text>
-  <circle cx="766" cy="24" r="3.5" fill="#B91C1C" class="accent-fill" />
-  <text x="878" y="27.5" text-anchor="end" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">DOSSIER // LIVE</text>
+    <!-- Top Header -->
+    <text x="28" y="24" font-size="12.5" font-weight="600" fill="#09090B" class="sans fg-fill">GitHub Telemetry</text>
+    <text x="148" y="24" font-size="11" fill="#71717A" class="mono muted-fill">@wali321</text>
+    <text x="856" y="24" text-anchor="end" font-size="10" fill="#71717A" class="mono muted-fill">SINCE 2023 · DAILY SYNC 00:00 UTC</text>
+    <circle cx="869" cy="19.5" r="4.5" fill="#16A34A" opacity="0.28" class="ok-fill sync-halo" />
+    <circle cx="869" cy="19.5" r="2.5" fill="#16A34A" class="ok-fill" />
 
-  <!-- Left Half: Scouting Telemetry Grid -->
-  <text x="22" y="71" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">01 // SCOUTING TELEMETRY</text>
-  <text x="436" y="71" text-anchor="end" font-size="10" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">@wali321</text>
-  <g transform="translate(22, 84)">
-    <g class="stat-enter delay-0">
-      <rect x="0" y="0" width="200" height="74" fill="#F2EDE2" stroke="#111811" stroke-width="1.5" class="bg-alt-fill ink-stroke" />
-      <rect x="14" y="10" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
-      <text x="14" y="25" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">COMMITS</text>
-      <text x="186" y="25" text-anchor="end" font-size="8.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">BOUNTY RATING</text>
-      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">384</text>
+    <!-- Upper 4-Column Metric Strip -->
+    <g transform="translate(28, 54)">
+      <g class="metric-cell">
+        <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Commits</text>
+        <text x="170" y="14" text-anchor="end" font-size="10" fill="#EA580C" class="mono accent-fill">all-time</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">420</text>
+      </g>
     </g>
-  </g>
-  <g transform="translate(236, 84)">
-    <g class="stat-enter delay-1">
-      <rect x="0" y="0" width="200" height="74" fill="#F2EDE2" stroke="#111811" stroke-width="1.5" class="bg-alt-fill ink-stroke" />
-      <rect x="14" y="10" width="22" height="2.5" fill="#111811" class="ink-fill" />
-      <text x="14" y="25" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">PUBLIC REPOS</text>
-      <text x="186" y="25" text-anchor="end" font-size="8.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">DEPLOYED UNITS</text>
-      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">6</text>
+    <g transform="translate(253, 54)">
+      <g class="metric-cell">
+        <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Repositories</text>
+        <text x="170" y="14" text-anchor="end" font-size="10" fill="#71717A" class="mono muted-fill">public</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">12</text>
+      </g>
     </g>
-  </g>
-  <g transform="translate(22, 170)">
-    <g class="stat-enter delay-2">
-      <rect x="0" y="0" width="200" height="74" fill="#F2EDE2" stroke="#111811" stroke-width="1.5" class="bg-alt-fill ink-stroke" />
-      <rect x="14" y="10" width="22" height="2.5" fill="#111811" class="ink-fill" />
-      <text x="14" y="25" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">STARS</text>
-      <text x="186" y="25" text-anchor="end" font-size="8.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">ACCLAIM</text>
-      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">0</text>
+    <g transform="translate(478, 54)">
+      <g class="metric-cell">
+        <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Stars</text>
+        <text x="170" y="14" text-anchor="end" font-size="10" fill="#71717A" class="mono muted-fill">earned</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">24</text>
+      </g>
     </g>
-  </g>
-  <g transform="translate(236, 170)">
-    <g class="stat-enter delay-3">
-      <rect x="0" y="0" width="200" height="74" fill="#F2EDE2" stroke="#111811" stroke-width="1.5" class="bg-alt-fill ink-stroke" />
-      <rect x="14" y="10" width="22" height="2.5" fill="#111811" class="ink-fill" />
-      <text x="14" y="25" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">FOLLOWERS</text>
-      <text x="186" y="25" text-anchor="end" font-size="8.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">SQUAD / NAKAMA</text>
-      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">3</text>
+    <g transform="translate(703, 54)">
+      <g class="metric-cell">
+        <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Followers</text>
+        <text x="170" y="14" text-anchor="end" font-size="10" fill="#71717A" class="mono muted-fill">network</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">18</text>
+      </g>
     </g>
-  </g>
 
-  <!-- Vertical Spine Divider -->
-  <line x1="456" y1="46" x2="456" y2="252" stroke="#111811" stroke-width="2" class="ink-stroke" />
+    <!-- Lower Left: Languages -->
+    <text x="28" y="156" font-size="13" font-weight="600" fill="#09090B" class="sans fg-fill">Languages</text>
+    <text x="422" y="156" text-anchor="end" font-size="10.5" fill="#71717A" class="mono muted-fill">byte share</text>
+    <rect x="28" y="168" width="394" height="8" rx="4" fill="#F4F4F5" class="surface-fill" />
+    <g transform="translate(28, 168)" clip-path="url(#spectrum-clip)">
+      <g>
+        <rect x="0.0" y="0" width="131.2" height="8" fill="#EA580C" class="lang-1-fill" />
+        <rect x="133.2" y="0" width="121.6" height="8" fill="#18181B" class="lang-2-fill" />
+        <rect x="256.8" y="0" width="102.3" height="8" fill="#2563EB" class="lang-3-fill" />
+        <rect x="361.1" y="0" width="19.3" height="8" fill="#0D9488" class="lang-4-fill" />
+        <rect x="382.4" y="0" width="11.6" height="8" fill="#71717A" class="lang-5-fill" />
+      </g>
+    </g>
+    <g>
+      <rect x="28" y="191.5" width="7" height="7" rx="2" fill="#EA580C" class="lang-1-fill" />
+      <text x="43" y="198" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Rust</text>
+      <rect x="158" y="193" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
+      <g transform="translate(158, 193)">
+        <rect x="0" y="0" width="66.6" height="5" rx="2.5" fill="#EA580C" class="lang-1-fill" />
+      </g>
+      <text x="422" y="198" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">34.0%</text>
+    </g>
+    <g>
+      <rect x="28" y="214.5" width="7" height="7" rx="2" fill="#18181B" class="lang-2-fill" />
+      <text x="43" y="221" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">TypeScript</text>
+      <rect x="158" y="216" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
+      <g transform="translate(158, 216)">
+        <rect x="0" y="0" width="61.7" height="5" rx="2.5" fill="#18181B" class="lang-2-fill" />
+      </g>
+      <text x="422" y="221" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">31.5%</text>
+    </g>
+    <g>
+      <rect x="28" y="237.5" width="7" height="7" rx="2" fill="#2563EB" class="lang-3-fill" />
+      <text x="43" y="244" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Python</text>
+      <rect x="158" y="239" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
+      <g transform="translate(158, 239)">
+        <rect x="0" y="0" width="51.9" height="5" rx="2.5" fill="#2563EB" class="lang-3-fill" />
+      </g>
+      <text x="422" y="244" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">26.5%</text>
+    </g>
+    <g>
+      <rect x="28" y="260.5" width="7" height="7" rx="2" fill="#0D9488" class="lang-4-fill" />
+      <text x="43" y="267" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">CSS</text>
+      <rect x="158" y="262" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
+      <g transform="translate(158, 262)">
+        <rect x="0" y="0" width="9.8" height="5" rx="2.5" fill="#0D9488" class="lang-4-fill" />
+      </g>
+      <text x="422" y="267" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">5.0%</text>
+    </g>
+    <g>
+      <rect x="28" y="283.5" width="7" height="7" rx="2" fill="#71717A" class="lang-5-fill" />
+      <text x="43" y="290" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Shell</text>
+      <rect x="158" y="285" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
+      <g transform="translate(158, 285)">
+        <rect x="0" y="0" width="5.9" height="5" rx="2.5" fill="#71717A" class="lang-5-fill" />
+      </g>
+      <text x="422" y="290" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">3.0%</text>
+    </g>
 
-  <!-- Right Half: Top Languages Ink Progress Bars -->
-  <text x="478" y="71" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">02 // TOP LANGUAGES</text>
-  <text x="878" y="71" text-anchor="end" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">SHARE</text>
-  <g>
-    <text x="478" y="102" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#B91C1C" class="mono accent-fill">01</text>
-    <text x="502" y="102" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Python</text>
-    <text x="878" y="102" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">33.6%</text>
-    <rect x="478" y="108" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
-    <rect x="478" y="108" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
-    <g transform="translate(478, 108)">
-      <rect x="0" y="0" width="134.4" height="8" fill="#B91C1C" class="accent-fill bar-anim delay-0" />
-    </g>
-  </g>
-  <g>
-    <text x="478" y="132" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">02</text>
-    <text x="502" y="132" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">TypeScript</text>
-    <text x="878" y="132" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">31.6%</text>
-    <rect x="478" y="138" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
-    <rect x="478" y="138" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
-    <g transform="translate(478, 138)">
-      <rect x="0" y="0" width="126.4" height="8" fill="#111811" class="ink-fill bar-anim delay-1" />
-    </g>
-  </g>
-  <g>
-    <text x="478" y="162" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">03</text>
-    <text x="502" y="162" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Rust</text>
-    <text x="878" y="162" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">26.9%</text>
-    <rect x="478" y="168" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
-    <rect x="478" y="168" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
+    <!-- Lower Right: Active Repositories & 24W Cadence -->
+    <text x="478" y="156" font-size="13" font-weight="600" fill="#09090B" class="sans fg-fill">Active Repositories</text>
+    <text x="872" y="156" text-anchor="end" font-size="10.5" fill="#71717A" class="mono muted-fill">featured</text>
     <g transform="translate(478, 168)">
-      <rect x="0" y="0" width="107.6" height="8" fill="#111811" class="ink-fill bar-anim delay-2" />
+      <g class="repo-card">
+        <rect x="0.5" y="0.5" width="393" height="50" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" class="surface-fill border-stroke" />
+        <rect x="12" y="11" width="10" height="10" rx="2" fill="none" stroke="#71717A" stroke-width="1.2" class="muted-stroke" />
+        <circle cx="17" cy="16" r="1.8" fill="#71717A" class="muted-fill" />
+        <text x="28" y="20" font-size="12" font-weight="600" fill="#09090B" class="mono fg-fill">orca-workspace</text>
+        <rect x="343" y="13.5" width="6" height="6" rx="1.5" fill="#EA580C" class="lang-1-fill" />
+        <text x="381" y="20" text-anchor="end" font-size="10.5" fill="#71717A" class="mono muted-fill">Rust</text>
+        <text x="12" y="38" font-size="11" fill="#71717A" class="sans muted-fill">Windows-native Rust + Tauri v2 multi-agent desktop…</text>
+      </g>
     </g>
-  </g>
-  <g>
-    <text x="478" y="192" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">04</text>
-    <text x="502" y="192" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">CSS</text>
-    <text x="878" y="192" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">6.3%</text>
-    <rect x="478" y="198" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
-    <rect x="478" y="198" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
-    <g transform="translate(478, 198)">
-      <rect x="0" y="0" width="25.2" height="8" fill="#111811" class="ink-fill bar-anim delay-3" />
+    <g transform="translate(478, 226)">
+      <g class="repo-card">
+        <rect x="0.5" y="0.5" width="393" height="50" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" class="surface-fill border-stroke" />
+        <rect x="12" y="11" width="10" height="10" rx="2" fill="none" stroke="#71717A" stroke-width="1.2" class="muted-stroke" />
+        <circle cx="17" cy="16" r="1.8" fill="#71717A" class="muted-fill" />
+        <text x="28" y="20" font-size="12" font-weight="600" fill="#09090B" class="mono fg-fill">action-abstention-benchma…</text>
+        <rect x="331" y="13.5" width="6" height="6" rx="1.5" fill="#2563EB" class="lang-3-fill" />
+        <text x="381" y="20" text-anchor="end" font-size="10.5" fill="#71717A" class="mono muted-fill">Python</text>
+        <text x="12" y="38" font-size="11" fill="#71717A" class="sans muted-fill">Empirical evaluation benchmark for autonomous agent…</text>
+      </g>
     </g>
-  </g>
-  <g>
-    <text x="478" y="222" font-size="10.5" font-weight="700" letter-spacing="0.05em" fill="#525B52" class="mono muted-fill">05</text>
-    <text x="502" y="222" font-size="11" font-weight="700" letter-spacing="0.03em" fill="#111811" class="mono ink-fill">Shell</text>
-    <text x="878" y="222" text-anchor="end" font-size="10.5" font-weight="700" fill="#111811" class="mono num ink-fill">1.6%</text>
-    <rect x="478" y="228" width="400" height="8" fill="#F2EDE2" stroke="#C9C3B6" stroke-width="1" class="bg-alt-fill subtle-stroke" />
-    <rect x="478" y="228" width="400" height="8" fill="url(#halftone-stats)" opacity="0.12" />
-    <g transform="translate(478, 228)">
-      <rect x="0" y="0" width="6.4" height="8" fill="#111811" class="ink-fill bar-anim delay-4" />
-    </g>
+    <text x="478" y="297" font-size="10" fill="#71717A" class="mono muted-fill">COMMIT CADENCE · 24W</text>
+    <rect x="688.0" y="294.9" width="4" height="5.1" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="695.8" y="293.8" width="4" height="6.2" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="703.6" y="294.9" width="4" height="5.1" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="711.4" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="719.2" y="293.8" width="4" height="6.2" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="727.0" y="291.6" width="4" height="8.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="734.8" y="293.8" width="4" height="6.2" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="742.6" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="750.4" y="290.4" width="4" height="9.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="758.2" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="766.0" y="293.8" width="4" height="6.2" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="773.8" y="291.6" width="4" height="8.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="781.6" y="289.3" width="4" height="10.7" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
+    <rect x="789.4" y="291.6" width="4" height="8.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="797.2" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="805.0" y="290.4" width="4" height="9.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="812.8" y="291.6" width="4" height="8.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="820.6" y="288.2" width="4" height="11.8" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-1" />
+    <rect x="828.4" y="290.4" width="4" height="9.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="836.2" y="289.3" width="4" height="10.7" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-2" />
+    <rect x="844.0" y="287.1" width="4" height="12.9" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
+    <rect x="851.8" y="290.4" width="4" height="9.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="859.6" y="288.2" width="4" height="11.8" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-1" />
+    <rect x="867.4" y="286.0" width="4" height="14.0" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-2" />
   </g>
 
-  <!-- Footer Strip -->
-  <line x1="2" y1="252" x2="898" y2="252" stroke="#111811" stroke-width="2" class="ink-stroke" />
-  <text x="22" y="274" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">STACK // NEXT.JS · TAURI V2 · RUST · PYTHON · FASTAPI · MULTI-AGENT AI WORKFLOWS</text>
-  <text x="878" y="274" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="#111811" class="mono ink-fill">CRON 0 0 * * * · AUTO-VERIFIED</text>
+  <rect x="0.5" y="0.5" width="899" height="315" rx="12" fill="none" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
 </svg>
