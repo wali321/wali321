@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Profile Hero Banner for wali321">
+  <style>
+    :root {
+      --bg: #FAF7F0;
+      --bg-alt: #F2EDE2;
+      --ink: #111811;
+      --ink-muted: #525B52;
+      --ink-subtle: #C9C3B6;
+      --accent: #B91C1C;
+      --accent-badge: #B91C1C;
+      --on-accent: #FAF7F0;
+      --mono: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111811;
+        --bg-alt: #182118;
+        --ink: #FAF7F0;
+        --ink-muted: #A3ACA3;
+        --ink-subtle: #2A342A;
+        --accent: #CF2E2E;
+        --accent-badge: #B91C1C;
+        --on-accent: #FAF7F0;
+      }
+    }
+    .bg-fill { fill: var(--bg); }
+    .bg-alt-fill { fill: var(--bg-alt); }
+    .ink-fill { fill: var(--ink); }
+    .muted-fill { fill: var(--ink-muted); }
+    .accent-fill { fill: var(--accent); }
+    .accent-badge-fill { fill: var(--accent-badge); }
+    .on-accent-fill { fill: var(--on-accent); }
+    .bg-stroke { stroke: var(--bg); }
+    .ink-stroke { stroke: var(--ink); }
+    .muted-stroke { stroke: var(--ink-muted); }
+    .subtle-stroke { stroke: var(--ink-subtle); }
+    .accent-stroke { stroke: var(--accent); }
+
+    .mono {
+      font-family: var(--mono);
+    }
+    .hero-name {
+      font-family: var(--mono);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .cursor {
+      animation: blink 1.1s steps(2, start) infinite;
+    }
+    .slash-main {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: slashDraw 0.75s var(--ease-out) 0.1s forwards;
+    }
+    .slash-sub {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: slashDraw 0.75s var(--ease-out) 0.22s forwards;
+    }
+    .slash-tick {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: slashDraw 0.45s var(--ease-out) 0.35s forwards;
+    }
+    .ticker-track {
+      animation: tickerScroll 12s var(--ease-out) infinite;
+    }
+    .katana-draw {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: slashDraw 0.8s var(--ease-out) 0.25s forwards;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes slashDraw {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes tickerScroll {
+      0%, 19% { transform: translateY(0px); }
+      25%, 44% { transform: translateY(-28px); }
+      50%, 69% { transform: translateY(-56px); }
+      75%, 94% { transform: translateY(-84px); }
+      100% { transform: translateY(-112px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .slash-main, .slash-sub, .slash-tick, .ticker-track, .katana-draw {
+        animation: none;
+        stroke-dashoffset: 0;
+        transform: none;
+        opacity: 1;
+      }
+    }
+  </style>
+
+  <defs>
+    <pattern id="halftone-hero" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
+      <circle cx="2" cy="2" r="1.1" fill="#111811" class="ink-fill" />
+    </pattern>
+
+    <linearGradient id="fade-bl" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <mask id="mask-bl">
+      <rect x="2" y="120" width="230" height="128" fill="url(#fade-bl)" />
+    </mask>
+
+    <linearGradient id="fade-tr" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <mask id="mask-tr">
+      <rect x="720" y="36" width="178" height="145" fill="url(#fade-tr)" />
+    </mask>
+
+    <clipPath id="ticker-clip">
+      <rect x="118" y="169" width="495" height="26" />
+    </clipPath>
+  </defs>
+
+  <!-- Base Manga Canvas -->
+  <rect x="2" y="2" width="896" height="246" fill="#FAF7F0" stroke="#111811" stroke-width="2" class="bg-fill ink-stroke" />
+
+  <!-- Corner Halftone Shading -->
+  <polygon points="3,128 226,247 3,247" fill="url(#halftone-hero)" mask="url(#mask-bl)" />
+  <polygon points="728,37 897,37 897,178" fill="url(#halftone-hero)" mask="url(#mask-tr)" />
+
+  <!-- Top Masthead Telemetry Bar -->
+  <line x1="2" y1="36" x2="898" y2="36" stroke="#111811" stroke-width="2" class="ink-stroke" />
+  <rect x="18" y="16" width="6" height="6" fill="#B91C1C" class="accent-fill" />
+  <text x="32" y="22.5" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">ISSUE // 01 · PROFILE.SYS</text>
+  <line x1="228" y1="2" x2="228" y2="36" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+  <text x="242" y="22.5" font-size="9.8" font-weight="600" letter-spacing="0.07em" fill="#525B52" class="mono muted-fill">NEXT.JS · TAURI V2 · RUST · PYTHON · FASTAPI · MULTI-AGENT AI</text>
+  <text x="880" y="22.5" text-anchor="end" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#111811" class="mono ink-fill">@wali321</text>
+
+  <!-- Angled Manga Gutter Separating Masthead and Emblem -->
+  <polygon points="658,36 666,36 646,248 638,248" fill="#F2EDE2" class="bg-alt-fill" />
+  <line x1="658" y1="36" x2="638" y2="248" stroke="#111811" stroke-width="2" class="ink-stroke" />
+  <line x1="666" y1="36" x2="646" y2="248" stroke="#111811" stroke-width="2" class="ink-stroke" />
+
+  <!-- Left / Center Masthead Content -->
+  <text x="36" y="74" font-size="12" font-weight="600" letter-spacing="0.06em" class="mono">
+    <tspan fill="#B91C1C" class="accent-fill">&gt;_</tspan><tspan dx="8" fill="#525B52" class="muted-fill">whoami --architect</tspan>
+  </text>
+
+  <text x="36" y="122" font-size="30" fill="#111811" class="hero-name ink-fill">S. WALI HAIDER RIZVI<tspan class="cursor accent-fill" fill="#B91C1C" dx="8">&#9610;</tspan></text>
+
+  <!-- Bleach Zangetsu / Reiatsu Animated Ink-Slash Reveal -->
+  <path d="M 36 144 C 190 140, 410 142, 596 144" fill="none" stroke="#111811" stroke-width="2.5" stroke-linecap="square" pathLength="100" class="ink-stroke slash-main" />
+  <path d="M 36 149 L 470 149" fill="none" stroke="#B91C1C" stroke-width="1.3" pathLength="100" class="accent-stroke slash-sub" />
+  <path d="M 550 152 L 560 136" fill="none" stroke="#B91C1C" stroke-width="1.8" pathLength="100" class="accent-stroke slash-tick" />
+  <path d="M 560 152 L 570 136" fill="none" stroke="#B91C1C" stroke-width="1.8" pathLength="100" class="accent-stroke slash-tick" />
+
+  <!-- Rotating Subtitle Ticker -->
+  <rect x="36" y="170" width="72" height="24" fill="none" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+  <text x="72" y="185.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.07em" fill="#B91C1C" class="mono accent-fill">SIGNAL</text>
+  <g clip-path="url(#ticker-clip)">
+    <g transform="translate(120, 186)">
+      <g class="ticker-track">
+        <text x="0" y="0" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#111811" class="mono ink-fill">Code · One Piece · Bleach · Football</text>
+        <text x="0" y="28" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#111811" class="mono ink-fill">Next.js · Tauri v2 · Rust · Python · FastAPI</text>
+        <text x="0" y="56" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#111811" class="mono ink-fill">Multi-Agent AI Workflows · Full-Stack Systems</text>
+        <text x="0" y="84" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#111811" class="mono ink-fill">Grand Line Mindset · Bankai Execution · Tactics &amp; Pace</text>
+        <text x="0" y="112" font-size="13.5" font-weight="600" letter-spacing="0.04em" fill="#111811" class="mono ink-fill">Code · One Piece · Bleach · Football</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="36" y="226" font-size="9.5" font-weight="600" letter-spacing="0.07em" fill="#525B52" class="mono muted-fill">[01] SYSTEMS &amp; AI · [02] GRAND LINE · [03] SOUL SOCIETY · [04] PITCH TACTICS</text>
+
+  <!-- Right Chamber Geometric Emblem (Straw Hat + Crossed Katana + Rotating Football Wireframe) -->
+  <g aria-label="Geometric Crest Emblem">
+    <!-- Outer Compass Ring & Cardinal Ticks -->
+    <circle cx="774" cy="142" r="72" fill="none" stroke="#525B52" stroke-width="1" stroke-dasharray="3 5" class="muted-stroke" />
+    <line x1="774" y1="64" x2="774" y2="74" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+    <line x1="774" y1="210" x2="774" y2="220" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+    <line x1="696" y1="142" x2="706" y2="142" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+    <line x1="842" y1="142" x2="852" y2="142" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+
+    <!-- Rotating Football Hex-Pentagon Wireframe -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 774 142" to="360 774 142" dur="42s" repeatCount="indefinite" />
+      <circle cx="774.0" cy="142.0" r="42" fill="none" stroke="#525B52" stroke-width="1.3" class="muted-stroke" />
+        <polygon points="774.0,128.0 787.3,137.7 782.2,153.3 765.8,153.3 760.7,137.7" fill="none" stroke="#111811" stroke-width="1.5" class="ink-stroke" />
+        <line x1="774.0" y1="128.0" x2="774.0" y2="113.0" stroke="#111811" stroke-width="1.3" class="ink-stroke" />
+        <polyline points="774.0,113.0 789.5,103.5 805.8,115.3 801.6,133.0" fill="none" stroke="#525B52" stroke-width="1.15" stroke-linejoin="round" class="muted-stroke" />
+        <line x1="787.3" y1="137.7" x2="801.6" y2="133.0" stroke="#111811" stroke-width="1.3" class="ink-stroke" />
+        <polyline points="801.6,133.0 815.4,144.9 809.2,164.0 791.0,165.5" fill="none" stroke="#525B52" stroke-width="1.15" stroke-linejoin="round" class="muted-stroke" />
+        <line x1="782.2" y1="153.3" x2="791.0" y2="165.5" stroke="#111811" stroke-width="1.3" class="ink-stroke" />
+        <polyline points="791.0,165.5 784.0,182.3 764.0,182.3 757.0,165.5" fill="none" stroke="#525B52" stroke-width="1.15" stroke-linejoin="round" class="muted-stroke" />
+        <line x1="765.8" y1="153.3" x2="757.0" y2="165.5" stroke="#111811" stroke-width="1.3" class="ink-stroke" />
+        <polyline points="757.0,165.5 738.8,164.0 732.6,144.9 746.4,133.0" fill="none" stroke="#525B52" stroke-width="1.15" stroke-linejoin="round" class="muted-stroke" />
+        <line x1="760.7" y1="137.7" x2="746.4" y2="133.0" stroke="#111811" stroke-width="1.3" class="ink-stroke" />
+        <polyline points="746.4,133.0 742.2,115.3 758.5,103.5 774.0,113.0" fill="none" stroke="#525B52" stroke-width="1.15" stroke-linejoin="round" class="muted-stroke" />
+    </g>
+
+    <!-- Crossed Katana Slash Lines with Tsuba Handguards -->
+    <path d="M 716 191 L 832 93" fill="none" stroke="#111811" stroke-width="2" stroke-linecap="square" pathLength="100" class="ink-stroke katana-draw" />
+    <line x1="734" y1="166" x2="744" y2="178" stroke="#111811" stroke-width="2.2" class="ink-stroke" />
+
+    <path d="M 716 93 L 832 191" fill="none" stroke="#B91C1C" stroke-width="2" stroke-linecap="square" pathLength="100" class="accent-stroke katana-draw" />
+    <line x1="804" y1="178" x2="814" y2="166" stroke="#B91C1C" stroke-width="2.2" class="accent-stroke" />
+
+    <!-- Stylized Straw Hat Silhouette Arc (with paper knockout halo for crisp intersection) -->
+    <path d="M 740 123 A 34 28 0 0 1 808 123" fill="none" stroke="#FAF7F0" stroke-width="5.5" class="bg-stroke" />
+    <path d="M 714 124 Q 774 117 834 124" fill="none" stroke="#FAF7F0" stroke-width="5.5" stroke-linecap="round" class="bg-stroke" />
+    <path d="M 740 123 A 34 28 0 0 1 808 123" fill="none" stroke="#111811" stroke-width="2.2" class="ink-stroke" />
+    <path d="M 741 118 Q 774 114 807 118" fill="none" stroke="#B91C1C" stroke-width="3.6" class="accent-stroke" />
+    <path d="M 714 124 Q 774 117 834 124" fill="none" stroke="#111811" stroke-width="2.2" stroke-linecap="round" class="ink-stroke" />
+
+    <text x="774" y="234" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="0.1em" fill="#525B52" class="mono muted-fill">CREST // 04-PILLAR</text>
+  </g>
+</svg>
