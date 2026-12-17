@@ -91,7 +91,7 @@
   <line x1="2" y1="46" x2="898" y2="46" stroke="#111811" stroke-width="2" class="ink-stroke" />
   <rect x="16" y="13" width="98" height="22" fill="#B91C1C" class="accent-badge-fill" />
   <text x="65" y="27.5" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="0.09em" fill="#FAF7F0" class="mono on-accent-fill">BOUNTY // XI</text>
-  <text x="128" y="28.5" font-size="13.5" font-weight="800" letter-spacing="0.06em" fill="#111811" class="mono num ink-fill">ACTIVE DEVELOPER · BOUNTY: 383 COMMITS</text>
+  <text x="128" y="28.5" font-size="13.5" font-weight="800" letter-spacing="0.06em" fill="#111811" class="mono num ink-fill">ACTIVE DEVELOPER · BOUNTY: 384 COMMITS</text>
   <circle cx="766" cy="24" r="3.5" fill="#B91C1C" class="accent-fill" />
   <text x="878" y="27.5" text-anchor="end" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#525B52" class="mono muted-fill">DOSSIER // LIVE</text>
 
@@ -104,7 +104,7 @@
       <rect x="14" y="10" width="22" height="2.5" fill="#B91C1C" class="accent-fill" />
       <text x="14" y="25" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#111811" class="mono ink-fill">COMMITS</text>
       <text x="186" y="25" text-anchor="end" font-size="8.5" font-weight="600" letter-spacing="0.06em" fill="#525B52" class="mono muted-fill">BOUNTY RATING</text>
-      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">383</text>
+      <text x="14" y="59" font-size="25" font-weight="800" fill="#111811" class="mono num ink-fill">384</text>
     </g>
   </g>
   <g transform="translate(236, 84)">
