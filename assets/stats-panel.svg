@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="stats-title stats-desc">
   <title id="stats-title">GitHub Telemetry and Languages for @wali321</title>
-  <desc id="stats-desc">GitHub telemetry for @wali321: 394 commits, 7 public repositories, 0 stars, 3 followers. Top languages: TypeScript 52.2%, Rust 22.9%, Python 18.1%, CSS 5.6%, Shell 1.2%.</desc>
+  <desc id="stats-desc">GitHub telemetry for @wali321: 395 commits, 8 public repositories, 0 stars, 3 followers. Top languages: TypeScript 54.7%, Rust 20.7%, Python 18.5%, CSS 5.1%, Shell 1.0%.</desc>
   <style>
     :root {
       --canvas: #FAFAFA;
@@ -128,14 +128,14 @@
       <g class="metric-cell">
         <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Commits</text>
         <text x="170" y="14" text-anchor="end" font-size="10" fill="#EA580C" class="mono accent-fill">all-time</text>
-        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">394</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">395</text>
       </g>
     </g>
     <g transform="translate(253, 54)">
       <g class="metric-cell">
         <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Repositories</text>
         <text x="170" y="14" text-anchor="end" font-size="10" fill="#71717A" class="mono muted-fill">public</text>
-        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">7</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">8</text>
       </g>
     </g>
     <g transform="translate(478, 54)">
@@ -159,11 +159,11 @@
     <rect x="28" y="168" width="394" height="8" rx="4" fill="#F4F4F5" class="surface-fill" />
     <g transform="translate(28, 168)" clip-path="url(#spectrum-clip)">
       <g>
-        <rect x="0.0" y="0" width="201.5" height="8" fill="#EA580C" class="lang-1-fill" />
-        <rect x="203.5" y="0" width="88.4" height="8" fill="#18181B" class="lang-2-fill" />
-        <rect x="293.9" y="0" width="69.9" height="8" fill="#2563EB" class="lang-3-fill" />
-        <rect x="365.8" y="0" width="21.6" height="8" fill="#0D9488" class="lang-4-fill" />
-        <rect x="389.4" y="0" width="4.6" height="8" fill="#71717A" class="lang-5-fill" />
+        <rect x="0.0" y="0" width="211.1" height="8" fill="#EA580C" class="lang-1-fill" />
+        <rect x="213.1" y="0" width="79.9" height="8" fill="#18181B" class="lang-2-fill" />
+        <rect x="295.0" y="0" width="71.4" height="8" fill="#2563EB" class="lang-3-fill" />
+        <rect x="368.4" y="0" width="19.7" height="8" fill="#0D9488" class="lang-4-fill" />
+        <rect x="390.1" y="0" width="3.9" height="8" fill="#71717A" class="lang-5-fill" />
       </g>
     </g>
     <g>
@@ -171,36 +171,36 @@
       <text x="43" y="198" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">TypeScript</text>
       <rect x="158" y="193" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 193)">
-        <rect x="0" y="0" width="102.3" height="5" rx="2.5" fill="#EA580C" class="lang-1-fill" />
+        <rect x="0" y="0" width="107.2" height="5" rx="2.5" fill="#EA580C" class="lang-1-fill" />
       </g>
-      <text x="422" y="198" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">52.2%</text>
+      <text x="422" y="198" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">54.7%</text>
     </g>
     <g>
       <rect x="28" y="214.5" width="7" height="7" rx="2" fill="#18181B" class="lang-2-fill" />
       <text x="43" y="221" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Rust</text>
       <rect x="158" y="216" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 216)">
-        <rect x="0" y="0" width="44.9" height="5" rx="2.5" fill="#18181B" class="lang-2-fill" />
+        <rect x="0" y="0" width="40.6" height="5" rx="2.5" fill="#18181B" class="lang-2-fill" />
       </g>
-      <text x="422" y="221" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">22.9%</text>
+      <text x="422" y="221" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">20.7%</text>
     </g>
     <g>
       <rect x="28" y="237.5" width="7" height="7" rx="2" fill="#2563EB" class="lang-3-fill" />
       <text x="43" y="244" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Python</text>
       <rect x="158" y="239" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 239)">
-        <rect x="0" y="0" width="35.5" height="5" rx="2.5" fill="#2563EB" class="lang-3-fill" />
+        <rect x="0" y="0" width="36.3" height="5" rx="2.5" fill="#2563EB" class="lang-3-fill" />
       </g>
-      <text x="422" y="244" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">18.1%</text>
+      <text x="422" y="244" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">18.5%</text>
     </g>
     <g>
       <rect x="28" y="260.5" width="7" height="7" rx="2" fill="#0D9488" class="lang-4-fill" />
       <text x="43" y="267" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">CSS</text>
       <rect x="158" y="262" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 262)">
-        <rect x="0" y="0" width="11.0" height="5" rx="2.5" fill="#0D9488" class="lang-4-fill" />
+        <rect x="0" y="0" width="10.0" height="5" rx="2.5" fill="#0D9488" class="lang-4-fill" />
       </g>
-      <text x="422" y="267" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">5.6%</text>
+      <text x="422" y="267" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">5.1%</text>
     </g>
     <g>
       <rect x="28" y="283.5" width="7" height="7" rx="2" fill="#71717A" class="lang-5-fill" />
@@ -209,7 +209,7 @@
       <g transform="translate(158, 285)">
         <rect x="0" y="0" width="4.0" height="5" rx="2.5" fill="#71717A" class="lang-5-fill" />
       </g>
-      <text x="422" y="290" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">1.2%</text>
+      <text x="422" y="290" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">1.0%</text>
     </g>
 
     <!-- Lower Right: Active Repositories & 24W Cadence -->
@@ -231,10 +231,10 @@
         <rect x="0.5" y="0.5" width="393" height="50" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" class="surface-fill border-stroke" />
         <rect x="12" y="11" width="10" height="10" rx="2" fill="none" stroke="#71717A" stroke-width="1.2" class="muted-stroke" />
         <circle cx="17" cy="16" r="1.8" fill="#71717A" class="muted-fill" />
-        <text x="28" y="20" font-size="12" font-weight="600" fill="#09090B" class="mono fg-fill">touchline-studio</text>
+        <text x="28" y="20" font-size="12" font-weight="600" fill="#09090B" class="mono fg-fill">photocol-gallery</text>
         <rect x="305" y="13.5" width="6" height="6" rx="1.5" fill="#EA580C" class="lang-1-fill" />
         <text x="381" y="20" text-anchor="end" font-size="10.5" fill="#71717A" class="mono muted-fill">TypeScript</text>
-        <text x="12" y="38" font-size="11" fill="#71717A" class="sans muted-fill">Mobile-first multi-sport set-piece tactics and choreography…</text>
+        <text x="12" y="38" font-size="11" fill="#71717A" class="sans muted-fill">LIGHT &amp; GRAIN — Local Raspberry Pi 4 DSLR photography…</text>
       </g>
     </g>
     <text x="478" y="297" font-size="10" fill="#71717A" class="mono muted-fill">COMMIT CADENCE · 24W</text>
@@ -261,7 +261,7 @@
     <rect x="844.0" y="293.6" width="4" height="6.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
     <rect x="851.8" y="286.6" width="4" height="13.4" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-2" />
     <rect x="859.6" y="286.0" width="4" height="14.0" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
-    <rect x="867.4" y="293.3" width="4" height="6.7" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="867.4" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
   </g>
 
   <rect x="0.5" y="0.5" width="899" height="315" rx="12" fill="none" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
