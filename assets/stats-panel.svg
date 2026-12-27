@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="stats-title stats-desc">
   <title id="stats-title">GitHub Telemetry and Languages for @wali321</title>
-  <desc id="stats-desc">GitHub telemetry for @wali321: 395 commits, 8 public repositories, 0 stars, 3 followers. Top languages: TypeScript 54.7%, Rust 20.7%, Python 18.5%, CSS 5.1%, Shell 1.0%.</desc>
+  <desc id="stats-desc">GitHub telemetry for @wali321: 406 commits, 8 public repositories, 0 stars, 3 followers. Top languages: TypeScript 56.2%, Rust 19.7%, Python 18.1%, CSS 5.0%, Shell 1.0%.</desc>
   <style>
     :root {
       --canvas: #FAFAFA;
@@ -128,7 +128,7 @@
       <g class="metric-cell">
         <text x="0" y="14" font-size="11.5" font-weight="500" fill="#71717A" class="sans muted-fill">Commits</text>
         <text x="170" y="14" text-anchor="end" font-size="10" fill="#EA580C" class="mono accent-fill">all-time</text>
-        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">395</text>
+        <text x="0" y="52" font-size="28" font-weight="700" letter-spacing="-0.02em" fill="#09090B" class="mono num fg-fill">406</text>
       </g>
     </g>
     <g transform="translate(253, 54)">
@@ -159,10 +159,10 @@
     <rect x="28" y="168" width="394" height="8" rx="4" fill="#F4F4F5" class="surface-fill" />
     <g transform="translate(28, 168)" clip-path="url(#spectrum-clip)">
       <g>
-        <rect x="0.0" y="0" width="211.1" height="8" fill="#EA580C" class="lang-1-fill" />
-        <rect x="213.1" y="0" width="79.9" height="8" fill="#18181B" class="lang-2-fill" />
-        <rect x="295.0" y="0" width="71.4" height="8" fill="#2563EB" class="lang-3-fill" />
-        <rect x="368.4" y="0" width="19.7" height="8" fill="#0D9488" class="lang-4-fill" />
+        <rect x="0.0" y="0" width="216.9" height="8" fill="#EA580C" class="lang-1-fill" />
+        <rect x="218.9" y="0" width="76.0" height="8" fill="#18181B" class="lang-2-fill" />
+        <rect x="296.9" y="0" width="69.9" height="8" fill="#2563EB" class="lang-3-fill" />
+        <rect x="368.8" y="0" width="19.3" height="8" fill="#0D9488" class="lang-4-fill" />
         <rect x="390.1" y="0" width="3.9" height="8" fill="#71717A" class="lang-5-fill" />
       </g>
     </g>
@@ -171,36 +171,36 @@
       <text x="43" y="198" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">TypeScript</text>
       <rect x="158" y="193" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 193)">
-        <rect x="0" y="0" width="107.2" height="5" rx="2.5" fill="#EA580C" class="lang-1-fill" />
+        <rect x="0" y="0" width="110.2" height="5" rx="2.5" fill="#EA580C" class="lang-1-fill" />
       </g>
-      <text x="422" y="198" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">54.7%</text>
+      <text x="422" y="198" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">56.2%</text>
     </g>
     <g>
       <rect x="28" y="214.5" width="7" height="7" rx="2" fill="#18181B" class="lang-2-fill" />
       <text x="43" y="221" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Rust</text>
       <rect x="158" y="216" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 216)">
-        <rect x="0" y="0" width="40.6" height="5" rx="2.5" fill="#18181B" class="lang-2-fill" />
+        <rect x="0" y="0" width="38.6" height="5" rx="2.5" fill="#18181B" class="lang-2-fill" />
       </g>
-      <text x="422" y="221" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">20.7%</text>
+      <text x="422" y="221" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">19.7%</text>
     </g>
     <g>
       <rect x="28" y="237.5" width="7" height="7" rx="2" fill="#2563EB" class="lang-3-fill" />
       <text x="43" y="244" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">Python</text>
       <rect x="158" y="239" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 239)">
-        <rect x="0" y="0" width="36.3" height="5" rx="2.5" fill="#2563EB" class="lang-3-fill" />
+        <rect x="0" y="0" width="35.5" height="5" rx="2.5" fill="#2563EB" class="lang-3-fill" />
       </g>
-      <text x="422" y="244" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">18.5%</text>
+      <text x="422" y="244" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">18.1%</text>
     </g>
     <g>
       <rect x="28" y="260.5" width="7" height="7" rx="2" fill="#0D9488" class="lang-4-fill" />
       <text x="43" y="267" font-size="12" font-weight="500" fill="#09090B" class="sans fg-fill">CSS</text>
       <rect x="158" y="262" width="196" height="5" rx="2.5" fill="#F4F4F5" class="surface-fill" />
       <g transform="translate(158, 262)">
-        <rect x="0" y="0" width="10.0" height="5" rx="2.5" fill="#0D9488" class="lang-4-fill" />
+        <rect x="0" y="0" width="9.8" height="5" rx="2.5" fill="#0D9488" class="lang-4-fill" />
       </g>
-      <text x="422" y="267" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">5.1%</text>
+      <text x="422" y="267" text-anchor="end" font-size="11.5" fill="#3F3F46" class="mono num secondary-fill">5.0%</text>
     </g>
     <g>
       <rect x="28" y="283.5" width="7" height="7" rx="2" fill="#71717A" class="lang-5-fill" />
@@ -239,29 +239,29 @@
     </g>
     <text x="478" y="297" font-size="10" fill="#71717A" class="mono muted-fill">COMMIT CADENCE · 24W</text>
     <rect x="688.0" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="695.8" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="703.6" y="295.4" width="4" height="4.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="695.8" y="295.4" width="4" height="4.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="703.6" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
     <rect x="711.4" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="719.2" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="727.0" y="293.6" width="4" height="6.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="719.2" y="293.6" width="4" height="6.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="727.0" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
     <rect x="734.8" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="742.6" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="750.4" y="292.4" width="4" height="7.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="758.2" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="766.0" y="295.4" width="4" height="4.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="773.8" y="294.8" width="4" height="5.2" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="781.6" y="294.2" width="4" height="5.8" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="789.4" y="288.7" width="4" height="11.3" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
-    <rect x="797.2" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="805.0" y="288.7" width="4" height="11.3" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-1" />
-    <rect x="812.8" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="742.6" y="292.4" width="4" height="7.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="750.4" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="758.2" y="295.4" width="4" height="4.6" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="766.0" y="294.8" width="4" height="5.2" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="773.8" y="294.2" width="4" height="5.8" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="781.6" y="288.7" width="4" height="11.3" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
+    <rect x="789.4" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="797.2" y="288.7" width="4" height="11.3" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-1" />
+    <rect x="805.0" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="812.8" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
     <rect x="820.6" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="828.4" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="836.2" y="295.1" width="4" height="4.9" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="844.0" y="293.6" width="4" height="6.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
-    <rect x="851.8" y="286.6" width="4" height="13.4" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-2" />
-    <rect x="859.6" y="286.0" width="4" height="14.0" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
-    <rect x="867.4" y="292.7" width="4" height="7.3" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="828.4" y="295.1" width="4" height="4.9" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="836.2" y="293.6" width="4" height="6.4" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
+    <rect x="844.0" y="286.6" width="4" height="13.4" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-2" />
+    <rect x="851.8" y="286.0" width="4" height="14.0" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-0" />
+    <rect x="859.6" y="289.3" width="4" height="10.7" rx="1.5" fill="#EA580C" class="accent-fill cadence-peak peak-1" />
+    <rect x="867.4" y="296.0" width="4" height="4.0" rx="1.5" fill="#D4D4D8" class="border-strong-fill" />
   </g>
 
   <rect x="0.5" y="0.5" width="899" height="315" rx="12" fill="none" stroke="#E4E4E7" stroke-width="1" class="border-stroke" />
